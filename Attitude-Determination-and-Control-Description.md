@@ -1,1 +1,1 @@
-Welcome to the GMAT-6-DOF-Simulator wiki!
+There is a good description of the process to develop an Attitude Determination and Control Description.

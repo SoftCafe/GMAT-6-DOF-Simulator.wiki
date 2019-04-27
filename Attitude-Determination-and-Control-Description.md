@@ -13,11 +13,11 @@ Acceptable phrases for identification are as follows:
 * "ADAC Sim"
 * "Simulator" or "Sim" (only where context is clear)
 
-The scope of the product is a software extension that models a 3-axis attitude determination and control system.  Note that the result of integration with GMAT will be a 6-degree of freedom mission simulation capability.  
+The scope of the product is a software extension that models a 3-axis ADAC subsystem.  Note that the result of integration with GMAT will be a 6-degree of freedom mission simulation capability.  
 
 The contributor shall avoid the ambiguity in identifying this product and project.  The best practice is to use the formal title once at the beginning of a topic then subsequently refer to the product as the "Simulator".
 ## **System Overview**
-The Simulator provides a facility for incorporation of 3-axis attitude determination and control subsystem model into the GMAT spacecraft, environment, and mission modeling script language.
+The Simulator provides a facility for incorporation of 3-axis ADAC subsystem model into the GMAT spacecraft, environment, and mission modeling script language.
 
 ADAC subsystem requirements are driven almost entirely by Mission Objectives and Spacecraft Characteristics. 
 
@@ -27,24 +27,20 @@ The execution of the particular simulation extension which is the object of this
 
 The ADAC Sim shall be created as a GMAT Resource using the GMAT "Create" resource command.
 
-The first step in design of a spacecraft attitude control system is to identify the spacecraft states and corresponding attitude control modes. This is why a GMAT user would create a mission model and execute it in GMAT, to design or further characterize the attitude control requirements for a design instance of a spacecraft and mission states.  For the Simulation, the modes and states shall be controlled by the GMAT modeling language.
+The first step in design of a spacecraft attitude control system is to identify the spacecraft states and corresponding attitude control modes. This is why a GMAT user would create a mission model and execute it in GMAT, to design or further characterize the attitude control requirements for a design instance of a spacecraft and mission states.  For the ADAC Sim, the modes and states shall be controlled by the GMAT modeling language.
 
 For a spacecraft, its states are typically associated with a sequence of events, such as Launch or Payload Separation.   
 
-The Simulation shall interact with mode commands defined in the GMAT modeling language to establish the following simulated ADACS modes.  In each of the following mode descriptions, further requirements detail will be developed within the specification section of this Wiki.  The modes themselves have been extracted from Table 19-6 of the SMAD[1]
+The Simulation shall interact with mode commands defined in the GMAT modeling language to establish the simulated ADAC subsystem modes.  Related to each of the following mode descriptions, further requirements will be developed within the specification section of this Wiki.  The modes themselves have been extracted from Table 19-6 of the SMAD[1] pp. 574 - 579 and are representative.
 * Reset: simulate an un-powered or otherwise dead state.  The simulation shall be available but otherwise quiescent until another mode command is executed.
-* Pure Spin Stabilization: simulate an ADAC subsystem which is processing and is able to sense angular rates and the direction of the sun.  The Simulation shall orient the vehicle principal axis 90-degrees perpendicular to the sensed sun vector.  The Simulation shall model spin stabilization about the vehicle principal axis. This mode may be used upon separation and/or as a contingency mode.  Reference SMAD[1] p. 575.
-* Zero Momentum: The Simulation shall model an ADAC subsystem which is is able to sense angular rates, control momentum in 3 axes, and provide a torque bias about any or all of the three axes. The Simulation shall null attitude errors derived from a commanded angle of pointing, or rotation rate.
-* Slew (Momentum Bias): The Simulation shall model an ADAC subsystem which is is able to sense angular rates, control momentum in 3 axes, and provide a torque bias about any or all of the three axes.  The Simulation shall slew the spacecraft about any one axis bringing it to a commanded pointing attitude or sequence of targeted pointing attitudes.
+* Pure Spin Stabilization: simulate an ADAC subsystem which is processing and is able to sense the direction of the sun.  The Simulation shall orient the vehicle principal axis 90-degrees perpendicular to the sensed sun vector.  The Simulation shall model spin stabilization about the vehicle principal axis such that body mounted solar arrays are maximally illuminated. Note that this mode may be used as a contingency state, or as part of post-launch separation.  
+* Zero Momentum: The Simulation shall model an ADAC subsystem which is processing, is able to sense angular rates, control momentum in 3 axes, and provide a torque bias about any or all of the three axes. The Simulation shall null attitude errors derived from a commanded angle of pointing, or rotation rate.
+* Slew (Momentum Bias): The Simulation shall model an ADAC subsystem which is is able to sense angular rates, control momentum in 3 axes, and provide a control torque about any or all of the three axes.  The Simulation shall slew the spacecraft about any one axis bringing it to a commanded pointing attitude. In order to perform an attitude hold of the commanded pointing, the Simulation shall transition between Momentum Bias and Zero Momentum modes.
 
 ## **Document Description**
 Note that the word "shall" within this Wiki, or any phrase containing it indicates a mandatory condition or requirement.
- 
-Where a "shall" is tentative the contributor shall so indicate using the bracketed acronym [TBR] for "To Be Revised".
-
-Where a "shall" is missing information, the contributor shall so indicate using the bracketed acronym [TBS] for "To Be Supplied."
-
-Where a missing feature, requirement, or condition is entirely missing, the contributor shall so indicate using the bracketed acronym [TBD] for "To Be Determined".
-
-Where [TBD] expressions are used, the contributor shall originate a Feature request using the template provided by the project.
+* Where a "shall" is tentative the contributor shall so indicate using the bracketed acronym [TBR] for "To Be Revised".
+* Where a "shall" is missing information, the contributor shall so indicate using the bracketed acronym [TBS] for "To Be Supplied."
+* Where a missing feature, requirement, or condition is entirely missing, the contributor shall so indicate using the bracketed acronym [TBD] for "To Be Determined".
+* Where [TBD] expressions are used, the contributor shall originate a Feature request using the template provided by the project.
 

@@ -13,7 +13,10 @@ Though the scope of the product is actually a software extension that models a 3
 ## **System Overview**
 The Simulator provides a facility for incorporation of 3-degree of freedom attitude determination and control into the GMAT spacecraft, environment, and mission modeling script language.
 
-Attitude Determination and Control (ADAC) subsystem requirements are driven almost entirely by Mission Objectives and Spacecraft Characteristics. For the Simulator a range of Missions and Spacecraft which can only be constrained by the mission modeling language must be accommodated.  For this reason, the developer must consider how each of the features described in this section are reflected in the allowable semantics of the GMAT modeling language.
+Attitude Determination and Control (ADAC) subsystem requirements are driven almost entirely by Mission Objectives and Spacecraft Characteristics. 
+
+For the Simulator a range of Missions and Spacecraft which can only be constrained by the mission modeling language must be accommodated.  For this reason, the developer must consider how each of the features described in this section are reflected in the allowable semantics of the GMAT modeling language.
+
 The first step in design of an attitude control system is to identify the attitude control modes by spacecraft state. The states and modes identified in Table 1 shall be simulated.
 
 ## **Document Description**

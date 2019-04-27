@@ -6,6 +6,28 @@ The Simulation shall model the following ADAC subsystem states:
 2. Contingency - command processing, sun sensor, magnetic torque, thrusters.
 3. Control - processing of commands, sun sensor, thrusters, reaction wheels, inertial reference unit
 
+The ADAC Sim shall model attitude control thrusters.
+
+The ADAC Sim shall model 3-Axis reaction wheel assemblies.
+
+The ADAC Sim shall model magnetic torque rod assemblies.
+
+The ADAC Sim shall model single-axis control moment gyros.
+
+The ADAC Sim shall model 3-Axis accelerometer assemblies.
+
+The ADAC Sim shall model 3-Axis gyroscope assemblies.
+
+The ADAC Sim shall model fine and coarse sun sensors.
+
+The ADAC Sim shall model Earth horizon sensors.
+
+The ADAC Sim shall model star trackers.
+
+The ADAC Sim shall model star cameras.
+
+The ADAC Sim shall model magnetometers.
+
 ## **Software**
 The ADAC Sim shall be created as a GMAT Resource using the GMAT "Create" resource command.
 

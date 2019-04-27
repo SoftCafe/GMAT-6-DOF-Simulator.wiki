@@ -8,6 +8,7 @@ The Simulation shall model the following ADAC subsystem states:
 
 ## **Software**
 The ADAC Sim shall be created as a GMAT Resource using the GMAT "Create" resource command.
+
 The ADAC Sim modes and states shall be controlled by the GMAT modeling language.
 ### Reset Mode
 The simulation shall be available but otherwise quiescent until another mode command is executed.

@@ -21,9 +21,9 @@ The Simulator provides a facility for incorporation of 3-axis ADAC subsystem mod
 
 ADAC subsystem requirements are driven almost entirely by Mission Objectives and Spacecraft Characteristics. 
 
-For the Simulator a range of Missions and Spacecraft which are be constrained by the use of the GMAT mission modeling language must be accommodated.  For this reason, the developer must consider how each of the features described in this section are reflected in the allowable semantics of the GMAT modeling language.  
+For the Simulator the range of Missions and Spacecraft that can be modeled are constrained by the semantics available in the GMAT mission modeling language.  For this reason, the developer must consider how each of the features to be implemented are reflected in the commands and resources defined by the GMAT modeling language.  
 
-The execution of the particular simulation extension which is the object of this project (e.g. "6-DOF Simulator") must be under the control of the modeling language.  There are other simulation extensions which may be executed in lieu of the subject Simulator.
+The execution of the particular simulation extension which is the object of this project (e.g. "6-DOF Simulator") must be created (or not) under the control of the modeling language.  The user may prefer other simulation extensions to be executed by his mission model, in lieu of the ADAC Sim which is the subject of this project.
 
 The ADAC Sim shall be created as a GMAT Resource using the GMAT "Create" resource command.
 
@@ -32,11 +32,13 @@ The first step in design of a spacecraft attitude control system is to identify 
 For a spacecraft, its states are typically associated with a sequence of events, such as Launch or Payload Separation.   
 
 The Simulation shall interact with mode commands defined in the GMAT modeling language to establish the simulated ADAC subsystem modes.  Related to each of the following mode descriptions, further requirements will be developed within the specification section of this Wiki.  The modes themselves have been extracted from Table 19-6 of the SMAD[1] pp. 574 - 579 and are representative.
-* Reset: simulate an un-powered or otherwise dead state.  The simulation shall be available but otherwise quiescent until another mode command is executed.
-* Pure Spin Stabilization: simulate an ADAC subsystem which is processing and is able to sense the direction of the sun.  The Simulation shall orient the vehicle principal axis 90-degrees perpendicular to the sensed sun vector.  The Simulation shall model spin stabilization about the vehicle principal axis such that body mounted solar arrays are maximally illuminated. Note that this mode may be used as a contingency state, or as part of post-launch separation.  
-* Zero Momentum: The Simulation shall model an ADAC subsystem which is processing, is able to sense angular rates, control momentum in 3 axes, and provide a torque bias about any or all of the three axes. The Simulation shall null attitude errors derived from a commanded angle of pointing, or rotation rate.
-* Slew (Momentum Bias): The Simulation shall model an ADAC subsystem which is is able to sense angular rates, control momentum in 3 axes, and provide a control torque about any or all of the three axes.  The Simulation shall slew the spacecraft about any one axis bringing it to a commanded pointing attitude. In order to perform an attitude hold of the commanded pointing, the Simulation shall transition between Momentum Bias and Zero Momentum modes.
+* **Reset**: simulate an un-powered or otherwise dead state.  The simulation shall be available but otherwise quiescent until another mode command is executed.
+* **Spin Stabilization**: simulate an ADAC subsystem which is processing and is able to sense the direction of the sun.  The Simulation shall orient the vehicle principal axis 90-degrees perpendicular to the sensed sun vector.  The Simulation shall model spin stabilization about the vehicle principal axis such that body mounted solar arrays are maximally illuminated. Note that this mode may be used as a contingency state, or as part of post-launch separation.  
+* **Zero Momentum**: The Simulation shall model an ADAC subsystem which is processing, is able to sense angular rates, control momentum in 3 axes, and provide a torque bias about any or all of the three axes. The Simulation shall null attitude errors derived from a commanded angle of pointing, or rotation rate.
+* **Momentum Bias**: The Simulation shall model an ADAC subsystem which is is able to sense angular rates, control momentum in 3 axes, and provide a control torque about any or all of the three axes.  The Simulation shall slew the spacecraft about any one axis bringing it to a commanded pointing attitude. In order to perform an attitude hold of the commanded pointing, the Simulation shall transition between Momentum Bias and Zero Momentum modes.
 
+Note that in the above two mode requirements, i.e. a single state of the ADAC subsystem, able to sense angular rates, control momentum in 3 axes, and provide a control torque about any or all of the three axes, is assigned two modes, e.g.
+Zero Momentum, and Momentum Bias.
 ## **Document Description**
 Note that the word "shall" within this Wiki, or any phrase containing it indicates a mandatory condition or requirement.
 * Where a "shall" is tentative the contributor shall so indicate using the bracketed acronym [TBR] for "To Be Revised".

@@ -31,6 +31,8 @@ The ADAC Sim shall model magnetometers.
 ## **Software**
 The ADAC Sim shall be created as a GMAT Resource using the GMAT "Create" resource command.
 
+The ADAC simulated hardware shall be created as GMAT Resources using the GMAT "Create" resource command.
+
 The ADAC Sim modes and states shall be controlled by the GMAT modeling language.
 ### Reset Mode
 The simulation shall be available but otherwise quiescent until another mode command is executed.
@@ -47,6 +49,11 @@ The Simulation shall shall command modeled ADAC subsystem hardware to slew the s
  
 In order to perform an attitude hold, the Simulation shall transition between Momentum Bias and Zero Momentum modes.
 ## **External Interfaces**
+The ADAC Sim shall accept Desired Attitude commands from the GMAT interface.
+
+The ADAC Sim shall accept definition of the spacecraft moments of inertia from the GMAT interface.
+
+The ADAC Sim shall provide the current kinematic (pointing) state to the GMAT interface on demand.
 ## **Adaptation**
 ## **Reliability**
 ## **Environment**

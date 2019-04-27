@@ -1,8 +1,26 @@
 # **Requirements**
 ## **Subsystem**
+The ADAC subsystem states are defined based upon the computing, sensing and actuating hardware that is available.
+The Simulation shall model the following ADAC subsystem states:
+1. Quiescent - command processing, no sensor or actuator is available.
+2. Contingency - command processing, sun sensor, magnetic torque, thrusters.
+3. Control - - processing of commands, sun sensor, thrusters, reaction wheels, inertial reference unit
+
 ## **Software**
 The ADAC Sim shall be created as a GMAT Resource using the GMAT "Create" resource command.
 The ADAC Sim modes and states shall be controlled by the GMAT modeling language.
+### Reset Mode
+The simulation shall be available but otherwise quiescent until another mode command is executed.
+### Spin Stabilization 
+The Simulation shall orient the vehicle principal axis 90-degrees perpendicular to the sensed sun vector.
+  
+The Simulation shall model spin stabilization about the vehicle principal axis such that body mounted solar arrays are illuminated. Note that this mode may be used as a contingency state, or as part of post-launch separation.  
+### Zero Momentum 
+The Simulation shall null attitude errors derived from a commanded angle of pointing, or rotation rate.
+### Momentum Bias 
+The Simulation shall slew the spacecraft about any one axis bringing it to a commanded pointing attitude.
+ 
+In order to perform an attitude hold, the Simulation shall transition between Momentum Bias and Zero Momentum modes.
 ## **External Interfaces**
 ## **Adaptation**
 ## **Reliability**

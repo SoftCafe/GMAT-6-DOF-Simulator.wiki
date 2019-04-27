@@ -8,6 +8,7 @@ Acceptable phrases for identification are as follows:
 * "6-DOF Simulator" [TBR]
 * "6-DOF Sim" [TBR]
 * "Simulator" (only where context is clear)
+
 Though the scope of the product is actually a software extension that models a 3-degree of freedom attitude control system, the formal name of the project is GMAT 6-Degree of Freedom Simulator, because the result of integration with GMAT will be a 6-degree of freedom mission simulation capability.  Therefore the contributor shall avoid the ambiguity of identifying this product as a "3-DOF" artifact.  It is best to simply refer to the product as the "Simulator".
 ## **System Overview**
 The Simulator provides a facility for incorporation of 3-degree of freedom attitude determination and control into the GMAT spacecraft, environment, and mission modeling script language.

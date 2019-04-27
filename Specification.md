@@ -1,6 +1,7 @@
 # **Requirements**
 ## **Subsystem**
 ## **Software**
+The ADAC Sim shall be created as a GMAT Resource using the GMAT "Create" resource command.
 ## **External Interfaces**
 ## **Adaptation**
 ## **Reliability**

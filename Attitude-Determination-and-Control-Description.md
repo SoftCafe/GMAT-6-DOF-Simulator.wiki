@@ -25,13 +25,9 @@ For the Simulator the range of Missions and Spacecraft that can be modeled are c
 
 The execution of the particular simulation extension which is the object of this project (e.g. "6-DOF Simulator") must be created (or not) under the control of the modeling language.  The user may prefer other simulation extensions to be executed by his mission model, in lieu of the ADAC Sim which is the subject of this project.
 
-The ADAC Sim shall be created as a GMAT Resource using the GMAT "Create" resource command.
+The first step in design of a spacecraft attitude control system is to identify the spacecraft states and corresponding attitude control modes. For a spacecraft, its states are typically associated with a sequence of events, such as Launch or Payload Separation.  This is why a GMAT user creates a mission model and executes it in GMAT, to design or further characterize the attitude control requirements for a design instance of a spacecraft states and mission modes.
 
-The first step in design of a spacecraft attitude control system is to identify the spacecraft states and corresponding attitude control modes. This is why a GMAT user would create a mission model and execute it in GMAT, to design or further characterize the attitude control requirements for a design instance of a spacecraft and mission states.  For the ADAC Sim, the modes and states shall be controlled by the GMAT modeling language.
-
-For a spacecraft, its states are typically associated with a sequence of events, such as Launch or Payload Separation.   
-
-The Simulation shall interact with mode commands defined in the GMAT modeling language to establish the simulated ADAC subsystem modes.  Related to each of the following mode descriptions, further requirements will be developed within the specification section of this Wiki.  The modes themselves have been extracted from Table 19-6 of the SMAD[1] pp. 574 - 579 and are representative.
+Related to each of the following mode descriptions, further requirements will be developed within the specification section of this Wiki.  The modes themselves have been extracted from Table 19-6 of the SMAD[1] pp. 574 - 579 and are representative.
 * **Reset**: simulate an un-powered or otherwise dead state.  The simulation shall be available but otherwise quiescent until another mode command is executed.
 * **Spin Stabilization**: simulate an ADAC subsystem which is processing and is able to sense the direction of the sun.  The Simulation shall orient the vehicle principal axis 90-degrees perpendicular to the sensed sun vector.  The Simulation shall model spin stabilization about the vehicle principal axis such that body mounted solar arrays are maximally illuminated. Note that this mode may be used as a contingency state, or as part of post-launch separation.  
 * **Zero Momentum**: The Simulation shall model an ADAC subsystem which is processing, is able to sense angular rates, control momentum in 3 axes, and provide a torque bias about any or all of the three axes. The Simulation shall null attitude errors derived from a commanded angle of pointing, or rotation rate.

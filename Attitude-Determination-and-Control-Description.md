@@ -2,22 +2,38 @@
 The objective of this project is a non-real-time, software simulation of a spacecraft attitude control system to be integrated with the NASA General Mission Analysis Tool (GMAT).  The target version of GMAT is R2018a. 
 The objective product of the project is considered an extension of GMAT.
 ## **Identification**
-The title of this project is the GMAT 6-Degree of Freedom Simulator.
+The title of this project is the GMAT 3-Degree if Freedom Attitude Control Simulator.
+
 Within this wiki, contributors shall be consistent with the identification of this product in order to avoid ambiguity with existing features of GMAT, actual attitude control systems, or any other simulation or type of simulation that may be in development or deployment.
+
 Acceptable phrases for identification are as follows:
-* "6-DOF Simulator" [TBR]
-* "6-DOF Sim" [TBR]
+* "3-DOF Simulator" [TBR]
+* "3-DOF Sim" [TBR]
 * "Simulator" (only where context is clear)
 
-Though the scope of the product is actually a software extension that models a 3-degree of freedom attitude control system, the formal name of the project is GMAT 6-Degree of Freedom Simulator, because the result of integration with GMAT will be a 6-degree of freedom mission simulation capability.  Therefore the contributor shall avoid the ambiguity of identifying this product as a "3-DOF" artifact.  It is best to simply refer to the product as the "Simulator".
+The scope of the product is a software extension that models a 3-degree of freedom attitude determination and control system.  Note that the result of integration with GMAT will be a 6-degree of freedom mission simulation capability.  
+
+The contributor shall avoid the ambiguity in identifying this product and project.  The best practice is to use the formal title once at the beginning of a topic then subsequently refer to the product as the "Simulator".
 ## **System Overview**
 The Simulator provides a facility for incorporation of 3-degree of freedom attitude determination and control into the GMAT spacecraft, environment, and mission modeling script language.
 
 Attitude Determination and Control (ADAC) subsystem requirements are driven almost entirely by Mission Objectives and Spacecraft Characteristics. 
 
-For the Simulator a range of Missions and Spacecraft which can only be constrained by the mission modeling language must be accommodated.  For this reason, the developer must consider how each of the features described in this section are reflected in the allowable semantics of the GMAT modeling language.
+For the Simulator a range of Missions and Spacecraft which are be constrained by the use of the GMAT mission modeling language must be accommodated.  For this reason, the developer must consider how each of the features described in this section are reflected in the allowable semantics of the GMAT modeling language.  
 
-The first step in design of an attitude control system is to identify the attitude control modes by spacecraft state. The states and modes identified in Table 1 shall be simulated.
+The execution of the particular simulation extension which is the object of this project (e.g. "3-DOF Simulator") must be under the control of the modeling language.  There are other simulation extensions which may be executed in lieu of the subject Simulator.
+
+The ADAC subsystem shall be created as a GMAT Resource using the GMAT "Create" resource command.
+
+The first step in design of a spacecraft attitude control system is to identify the spacecraft states and corresponding attitude control modes. This is why a GMAT user would create a mission model and execute it in GMAT, to design or further characterize the attitude control requirements for a design instance of a spacecraft and mission states.  For the Simulation, the modes and states shall be controlled by the GMAT modeling language.
+
+
+For a spacecraft, its states are typically associated with a sequence of events, such as Launch or Payload Separation.   
+
+The Simulation shall interact with mode commands defined in the GMAT modeling language to establish the following simulated ADACS modes.  In each of the following mode descriptions, further requirements detail will be developed within the specification section of this Wiki.  The modes themselves have been extracted from Table 19-6 of the SMAD
+* Reset: simulate an un-powered or otherwise dead state.  The simulation shall be available but otherwise quiescent until another mode command is executed.
+* Pure Spin Stabilization: simulate an ADAC system which is processing and is able to sense angular rates and the direction of the sun.  The Simulation shall orient the vehicle principal axis 90-degrees perpendicular to the sensed sun vector.  The Simulation shall initiate spin stabilization about the vehicle principal axis. This mode may be used upon separation and/or as a contingency mode.
+* Bias Momentum
 
 ## **Document Description**
 Note that the word "shall" within this Wiki, or any phrase containing it indicates a mandatory condition or requirement.

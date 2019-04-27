@@ -4,7 +4,7 @@ The ADAC subsystem states are defined based upon the computing, sensing and actu
 The Simulation shall model the following ADAC subsystem states:
 1. Quiescent - command processing, no sensor or actuator is available.
 2. Contingency - command processing, sun sensor, magnetic torque, thrusters.
-3. Control - - processing of commands, sun sensor, thrusters, reaction wheels, inertial reference unit
+3. Control - processing of commands, sun sensor, thrusters, reaction wheels, inertial reference unit
 
 ## **Software**
 The ADAC Sim shall be created as a GMAT Resource using the GMAT "Create" resource command.

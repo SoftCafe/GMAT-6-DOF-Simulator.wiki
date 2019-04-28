@@ -6,6 +6,10 @@ The Simulation shall model the following ADAC subsystem states:
 2. Contingency - command processing, sun sensor, magnetic torque, thrusters.
 3. Control - processing of commands, sun sensor, thrusters, reaction wheels, inertial reference unit
 
+The ADAC Sim shall extend the GMAT spacecraft model by modeling its moments of Inertia.
+
+The ADAC Sim shall convert forces applied to the spacecraft to torques for use in Attitude Determination. 
+
 The ADAC Sim shall model attitude control thrusters.
 
 The ADAC Sim shall model 3-Axis reaction wheel assemblies.

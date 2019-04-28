@@ -29,6 +29,8 @@ The first step in design of a spacecraft attitude control system is to identify 
 
 The particular complement of ADAC sensors and actuators, such as reaction wheels or sun sensors, must also be created in the modeling language, since the mission toolkit must model a variety of different spacecraft.
 
+Forces applied to the spacecraft by the reaction control thrusters or main propulsion appear as torques to the attitude determination subsystem.  The torques result from the moment arm of each force relative to the centroid of the spacecraft. it is necessary for the Simulation to model the moment of inertia of the spacecraft in order to calculate the associated control and disturbance torques as input for attitude determination.
+
 Related to each of the following mode descriptions, further requirements will be developed within the specification section of this Wiki.  The modes themselves have been extracted from Table 19-6 of the SMAD[1] pp. 574 - 579 and are representative.
 * **Reset**: simulate a non-controlling state.  The simulation is listening for commands, may have access to limited sensor data, but is otherwise quiescent (no simulated ADAC outputs). This is the base start-up mode.
 * **Spin Stabilization**: simulate an ADAC subsystem which is processing and is able to sense the direction of the sun.  The Simulation. The Simulation models spin stabilization about the vehicle principal axis such that body mounted solar arrays are maximally illuminated. Note that this mode may be used as a contingency state, or as part of post-launch separation.  

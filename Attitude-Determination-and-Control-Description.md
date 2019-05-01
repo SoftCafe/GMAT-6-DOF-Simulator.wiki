@@ -17,7 +17,7 @@ The scope of the product is a software extension that models a 3-axis ADAC subsy
 
 The contributor shall avoid the ambiguity in identifying this product and project.  The best practice is to use the formal title once at the beginning of a topic then subsequently refer to the product as the "Simulator".
 ## **System Overview**
-The Simulator provides a facility for incorporation of 3-axis ADAC subsystem model into the GMAT spacecraft, environment, and mission modeling script language.
+The Simulator provides a facility for incorporation of a 3-axis ADAC subsystem model into the GMAT spacecraft, environment, and mission modeling script language.
 
 ADAC subsystem requirements are driven almost entirely by Mission Objectives and Spacecraft Characteristics. 
 
@@ -25,7 +25,7 @@ For the Simulator the range of Missions and Spacecraft that can be modeled are c
 
 The execution of the particular simulation extension which is the object of this project (e.g. "6-DOF Simulator") must be created (or not) under the control of the modeling language.  The user may prefer other simulation extensions to be executed by his mission model, in lieu of the ADAC Sim which is the subject of this project.
 
-The first step in design of a spacecraft attitude control system is to identify the spacecraft states and corresponding attitude control modes. For a spacecraft, its states are typically associated with a sequence of events, such as Launch or Payload Separation.  This is why a GMAT user creates a mission model and executes it in GMAT, to design or further characterize the attitude control requirements for a design instance of a spacecraft states and mission modes.
+The first step in design of a spacecraft attitude control system is to identify the spacecraft states and corresponding attitude control modes. For a spacecraft, its states are typically associated with a sequence of events, such as Launch or Payload Separation.  This is why a GMAT user creates a mission model and executes it in GMAT, to design or further characterize the attitude control requirements for a design instance of spacecraft states and mission modes.
 
 The particular complement of ADAC sensors and actuators, such as reaction wheels or sun sensors, must also be created in the modeling language, since the mission toolkit must model a variety of different spacecraft.
 

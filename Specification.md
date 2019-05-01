@@ -49,7 +49,7 @@ The Simulation shall model spin stabilization about the vehicle principal axis. 
 ### Zero Momentum 
 The Simulation shall command modeled ADAC subsystem hardware to null attitude errors derived from a commanded angle of pointing, or rotation rate.
 ### Momentum Bias 
-The Simulation shall shall command modeled ADAC subsystem hardware to slew the spacecraft about any one axis bringing it to a commanded pointing attitude.
+The Simulation shall command modeled ADAC subsystem hardware to slew the spacecraft about any one axis bringing it to a commanded pointing attitude.
  
 In order to perform an attitude hold, the Simulation shall transition between Momentum Bias and Zero Momentum modes.
 ## **External Interfaces**

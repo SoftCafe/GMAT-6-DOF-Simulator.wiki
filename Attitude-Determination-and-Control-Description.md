@@ -19,8 +19,6 @@ The contributor shall avoid the ambiguity in identifying this product and projec
 ## **System Overview**
 The Simulator provides a facility for incorporating a user modeled 3-axis ADAC subsystem into the GMAT resource and mission modeling script language for non-real-time simulation. Note that the GMAT system modeling language must be extended to include models of attitude determination sensors, attitude control actuators, spacecraft dynamics, and control laws.  Requirements appear in the specification section of the Wiki.
 
-The developer must consider how each of the features to be implemented are reflected in the commands and resources defined by the GMAT modeling language.  
-
 The first step in design of a spacecraft attitude control system is to identify the spacecraft states and corresponding attitude control modes. For a spacecraft, its states are typically associated with a sequence of events, such as Launch or Payload Separation.  This is why a GMAT user creates a mission model and executes it in GMAT, to design or further characterize the attitude control requirements for a design instance of spacecraft states and mission modes. 
 
 The ADACS system state can be defined by the set of powered and active sensors provided by the spacecraft, the active actuators provided by the spacecraft, any substate of these sensors and actuators which are active, and the current mass properties of the spacecraft. The particular complement of sensors and actuators which define the 6-DOF Simulator state are created and activated using the GMAT modeling language.  This enables GMAT to model a variety of different spacecraft configurations.

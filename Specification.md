@@ -33,9 +33,11 @@ The ADAC Sim shall model star cameras.
 The ADAC Sim shall model magnetometers.
 
 ## **Software**
-The ADAC Sim shall be created as a GMAT Resource using the GMAT "Create" resource command.
+The ADAC Sim shall be created as one or more GMAT Resources using the GMAT "Create" resource command.
 
-The ADAC simulated hardware shall be created as GMAT Resources using the GMAT "Create" resource command.
+Simulated ADAC sensor and actuator hardware shall be created as one or more GMAT Resources using the GMAT "Create" command.
+
+The ADAC Sim hardware models shall extend the spacecraft model under control of the GMAT model language.
 
 The ADAC Sim modes and states shall be controlled by the GMAT modeling language.
 ### Reset Mode

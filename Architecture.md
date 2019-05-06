@@ -37,7 +37,7 @@ The following paragraphs provide a summary of the information provided in the Fi
 * Ephemeris
 * External Force
 * Mass Properties
-## **Internal Interfaces Decomposition
+## **Internal Interfaces Decomposition**
 * Actuator Commands
 * Actuator Modes
 * Control Torques

@@ -30,7 +30,7 @@ The following paragraphs provide a summary of the information provided in the Fi
 * Spacecraft Actuator Models (SAM)
 * Spacecraft Disturbance Models (SDM)
 * Force Alignment Models (FAM)
-*Spacecraft Dynamics Model (SDM)
+* Spacecraft Dynamics Model (SDM)
 ## **External Interface Decomposition**
 * GMAT Command
 * Kinematics

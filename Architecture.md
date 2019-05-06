@@ -50,4 +50,17 @@ The following paragraphs provide a summary of the information provided in the Fi
 # **Assumptions**
 # **Operation**
 # **External Interfaces**
+## GMAT Command
+## Kinematics
+## Ephemeris
+## External Force
+## Mass Properties
 # **Internal Interfaces**
+## Actuator Commands
+## Actuator Modes
+## Control Torques
+## Disturbance Torques
+## Attitude Angles
+## Attitude Rates
+## Attitude Measurements
+## Attitude State Vector

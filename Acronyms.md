@@ -1,4 +1,5 @@
-* AD: Attitude Determination* ADAC: Attitude Determination and Control
+* AD: Attitude Determination
+* ADAC: Attitude Determination and Control
 * ASM: Attitude Sensor Model
 * CTL: Control Law 
 * DOF: Degree of Freedom

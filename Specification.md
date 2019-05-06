@@ -3,8 +3,8 @@
 The ADAC subsystem states are defined based upon the computing, sensing and actuating hardware that is available.
 The Simulation shall model the following ADAC subsystem states:
 1. Quiescent - command processing, no sensor or actuator is available.
-2. Contingency - command processing, sun sensor, magnetic torque, thrusters.
-3. Control - processing of commands, sun sensor, thrusters, reaction wheels, inertial reference unit
+2. Contingency - command processing, designated critical sensors, designated critical actuators.
+3. Control - command processing, full sensor complement, full actuator complement
 
 The ADAC Sim shall extend the GMAT spacecraft model by modeling its moments of Inertia.
 
@@ -37,7 +37,7 @@ The ADAC Sim shall be created as one or more GMAT Resources using the GMAT "Crea
 
 Simulated ADAC sensor and actuator hardware shall be created as one or more GMAT Resources using the GMAT "Create" command.
 
-The ADAC Sim hardware models shall extend the spacecraft model under control of the GMAT model language.
+The ADAC Sim hardware models shall extend the spacecraft model by including its moments of inertia using the GMAT model language.
 
 The ADAC Sim modes and states shall be controlled by the GMAT modeling language.
 ### Reset Mode

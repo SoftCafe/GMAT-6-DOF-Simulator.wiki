@@ -60,6 +60,10 @@ The ADAC Sim shall accept Desired Attitude commands from the GMAT interface.
 The ADAC Sim shall accept definition of the spacecraft moments of inertia from the GMAT interface.
 
 The ADAC Sim shall provide the current kinematic (pointing) state to the GMAT interface on demand.
+
+The ADAC Sim shall accept a force vector from the GMAT interface.
+
+The ADAC Sim shall accept an epoch and ephemeris from the GMAT interface.
 ## **Adaptation**
 ## **Reliability**
 ## **Environment**

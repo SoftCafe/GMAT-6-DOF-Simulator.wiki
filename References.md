@@ -1,6 +1,8 @@
 # **References**
 [1] J. R. Wertz, D. F. Everett and J. J. Puschell, Space Mission Engineering: The New SMAD, Hawthorne, California: Microcosm Press, 2011.
 
+[3] D. A. Vallado, W. D. McClain, Fundamentals of Astrodynamics and Applications, Fourth Ed., Hawthorne, California, Microcosm Press, 2013
+
 Modern Control Engineering (Katsuhiko Ogata)
 
 Pattern Classification (Duda and Hart)

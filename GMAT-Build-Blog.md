@@ -12,7 +12,7 @@ GMAT uses third-party apps and frameworks which must be built in specific locati
 
 [WxWidgets Cross-Platform GUI Library](https://www.wxwidgets.org/)
 
-The build documentation for prerequisites is a mess.  We're not even sure which versions of the above library are required. One source is a power-point presentation from 2010 located in "~\GMAT R2018a/doc/PapersAndPresentations/DeveloperTalks/Compiling GMAT.pptx". This presentation does not list Xerces but somewhere along the way, it became a prerequisite.
+The build documentation for prerequisites is a mess.  We're not even sure which versions of the above libraries are required. One source is a power-point presentation from 2010 located in "~\GMAT R2018a/doc/PapersAndPresentations/DeveloperTalks/Compiling GMAT.pptx". This presentation does not list Xerces but somewhere along the way, it became a prerequisite.
 # Building NASA GMAT for Apple "Xcode" using MacPorts
 Here we demonstrate how I did the c-make configuration for Apple Mojave (MacOS 10.14).
 

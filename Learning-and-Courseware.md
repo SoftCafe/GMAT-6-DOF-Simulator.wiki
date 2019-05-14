@@ -1,9 +1,11 @@
 Daniel offers some texts for relevant courses which may be found under the References Page.
 
-References are relevant texts from which our project members have either taken courses or developed code from them.
+Acceptable references are relevant texts from which our project members have either taken courses or developed code from them.
 
 # Online Courseware
+One or more of our project members have viewed, are viewing, or plan to view the online courseware included in this section.
 ## MIT Online 
+* [Linear Algebra with Dr. Strang](https://ocw.mit.edu/courses/mathematics/18-06-linear-algebra-spring-2010/)
 * [Dynamics, Aeronautics and Astronautics](https://ocw.mit.edu/courses/aeronautics-and-astronautics/16-07-dynamics-fall-2009/)
 * [Dynamics and Control](https://ocw.mit.edu/courses/mechanical-engineering/2-003j-dynamics-and-control-i-fall-2007/)
 * [Modeling Dynamics and Control I](https://ocw.mit.edu/courses/mechanical-engineering/2-003-modeling-dynamics-and-control-i-spring-2005/)

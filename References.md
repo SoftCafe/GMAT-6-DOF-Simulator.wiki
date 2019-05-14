@@ -11,6 +11,7 @@
 * [Current Development](http://gmatcentral.org/display/GW/Current+Development+Dashboard)
 * [Mathematical Specification](http://sourceforge.net/p/gmat/code/HEAD/tree/trunk/doc/SystemDocs/MathematicalSpecification/GMATMathSpec.pdf?format=raw)
 * [JIRA Bug Tracker Portal](http://li64-187.members.linode.com:8080/)
+
 [4] [How to Write New Components](http://gmatcentral.org/display/GW/How+To+Write+New+Components)
 * [How to Compile GMAT](http://gmatcentral.org/display/GW/Compiling)
 * [How to Add a New Resource](http://gmatcentral.org/display/GW/How+to+Add+a+New+Resource)

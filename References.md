@@ -5,6 +5,14 @@
 
 [3] [GMAT Developer Resources](http://gmatcentral.org/display/GW/For+Contributors)
 
+[4] [How to Write New Components](http://gmatcentral.org/display/GW/How+To+Write+New+Components)
+* [How to Compile GMAT](http://gmatcentral.org/display/GW/Compiling)
+* [How to Add a New Resource](http://gmatcentral.org/display/GW/How+to+Add+a+New+Resource)
+* [How to Add a New Command](http://gmatcentral.org/display/GW/How+to+Add+a+New+Command)
+* [How to Create GMAT Panels](http://gmatcentral.org/display/GW/How+to+Create+GMAT+Panels)
+* [How to write a Plugin](http://gmatcentral.org/display/GW/How+to+write+a+Plugin)
+* [How to Add a new Attitude Parameter](http://gmatcentral.org/display/GW/How+to+Add+a+new+Attitude+Parameter)
+* [How to Add an Attitude Model](http://gmatcentral.org/display/GW/How+to+Add+an+Attitude+Model)
 # **Relevant GMAT Planned Features**
 GMAT R2019a planned for 31 October 2019 has the following features in development which might contain significant reuse for the 6-DOF Simulator.
 

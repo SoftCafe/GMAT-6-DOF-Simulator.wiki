@@ -1,0 +1,1 @@
+Here, we will discuss algorithms necessary to code the project.

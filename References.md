@@ -1,9 +1,18 @@
-# **Documents**
-[1] J. R. Wertz, D. F. Everett and J. J. Puschell, Space Mission Engineering: The New SMAD, Hawthorne, California: Microcosm Press, 2011. 
+# **References**
+[1] J. R. Wertz, D. F. Everett and J. J. Puschell, Space Mission Engineering: The New SMAD, Hawthorne, California: Microcosm Press, 2011.
+
+Modern Control Engineering (Katsuhiko Ogata)
+
+Pattern Classification (Duda and Hart)
+
+Mathematical Methods and Algorithms for Signal Processing (Todd Moon, Wynn C. Stirling)
+
+Applied Numerical Methods for Engineers and Scientist (Singiresu S. Rao)
+
 # **Links**
 [2] [GMAT Online User Documentation](http://gmat.sourceforge.net/docs/R2018a/html/)
 
-[3] [GMAT Developer Resources](http://gmatcentral.org/display/GW/For+Contributors)
+[GMAT Developer Resources](http://gmatcentral.org/display/GW/For+Contributors)
 * [Projects/Ideas](http://gmatcentral.org/pages/viewpage.action?pageId=4456633)
 * [Contributing to Development](http://li394-117.members.linode.com:8090/display/GW/Development)
 * [Contributing to Testing](http://li394-117.members.linode.com:8090/display/GW/Testing)
@@ -11,8 +20,7 @@
 * [Current Development](http://gmatcentral.org/display/GW/Current+Development+Dashboard)
 * [Mathematical Specification](http://sourceforge.net/p/gmat/code/HEAD/tree/trunk/doc/SystemDocs/MathematicalSpecification/GMATMathSpec.pdf?format=raw)
 * [JIRA Bug Tracker Portal](http://li64-187.members.linode.com:8080/)
-
-[4] [How to Write New Components](http://gmatcentral.org/display/GW/How+To+Write+New+Components)
+[How to Write New Components](http://gmatcentral.org/display/GW/How+To+Write+New+Components)
 * [How to Compile GMAT](http://gmatcentral.org/display/GW/Compiling)
 * [How to Add a New Resource](http://gmatcentral.org/display/GW/How+to+Add+a+New+Resource)
 * [How to Add a New Command](http://gmatcentral.org/display/GW/How+to+Add+a+New+Command)

@@ -1,6 +1,6 @@
 There are many ways to build GMAT.  The first thing you have to realize is that GMAT has been built for many different platforms since it's 2008 release using many different build systems.  We see files and documentation for various versions of Make, CMAKE Visual Studio 2008, 2012, 2015, 2017, mingw, etc., etc., etc.  The point is there is lot of debris and you can't trust the documentation you find under the build tree.  Here we document tips and techniques, good sources of information, etc. that allow us to successfully build code on the platforms we use.
 
-# Build Prequisites
+# Build Prequisites - All Platforms
 GMAT uses third-party apps and frameworks which must be built in specific locations before you can even start to build GMAT.  For instance, the following three should be built in "~/GMAT R2018a/ThirdParty".  
 * ~/GMAT R2018a/ThirdParty/WxWidgets
 * ~/GMAT R2018a/ThirdParty/CSPICE (not really optional)

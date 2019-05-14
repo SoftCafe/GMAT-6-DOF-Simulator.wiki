@@ -6,6 +6,7 @@ Acceptable references are relevant texts from which our project members have eit
 One or more of our project members have viewed, are viewing, or plan to view the online courseware included in this section.
 ## MIT Online 
 * [Linear Algebra with Dr. Strang](https://ocw.mit.edu/courses/mathematics/18-06-linear-algebra-spring-2010/)
+* [Learn Differential Equations: Up Close](https://ocw.mit.edu/resources/res-18-009-learn-differential-equations-up-close-with-gilbert-strang-and-cleve-moler-fall-2015/index.htm)
 * [Dynamics, Aeronautics and Astronautics](https://ocw.mit.edu/courses/aeronautics-and-astronautics/16-07-dynamics-fall-2009/)
 * [Dynamics and Control](https://ocw.mit.edu/courses/mechanical-engineering/2-003j-dynamics-and-control-i-fall-2007/)
 * [Modeling Dynamics and Control I](https://ocw.mit.edu/courses/mechanical-engineering/2-003-modeling-dynamics-and-control-i-spring-2005/)

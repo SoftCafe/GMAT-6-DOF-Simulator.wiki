@@ -1,0 +1,1 @@
+In case you need a place to log something you've done or want to do. 

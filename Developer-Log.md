@@ -1,5 +1,3 @@
-In case you need a place to log something you've done or want to do. 
-
 ## March 01, 2020 (Jonathan Nacionales)
 
 Found the following papers. Will read in detail later.

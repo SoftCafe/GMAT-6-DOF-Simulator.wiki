@@ -1,5 +1,15 @@
 In case you need a place to log something you've done or want to do. 
 
+## March 01, 2020 (Jonathan Nacionales)
+
+Found the following papers. Will read in detail later.
+* Small satellites and CubeSats: Survey of structures,
+architectures, and protocols (https://www.scnl.diten.unige.it/publications/2018-IJSCN-Small_satellites.pdf)
+* CubeSat Communications: Recent Advances and
+Future Challenges (https://arxiv.org/pdf/1908.09501.pdf)
+
+
+
 ## February 28, 2020 (Jonathan Nacionales)
 
 ### Alternative Simulation Tools

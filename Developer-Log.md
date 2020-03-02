@@ -8,7 +8,9 @@ Future Challenges (https://arxiv.org/pdf/1908.09501.pdf)
 * A First-Order Logic Semantics for
 Communication-Parametric BPMN
 Collaborations (https://oatao.univ-toulouse.fr/24922/1/houhou_24922.pdf)
-
+* A First-Order Logic Semantics
+for Communication-Parametric
+BPMN Collaborations (http://pardi.enseeiht.fr/Papers/BPM19_slides.pdf)
 
 ## February 28, 2020 (Jonathan Nacionales)
 

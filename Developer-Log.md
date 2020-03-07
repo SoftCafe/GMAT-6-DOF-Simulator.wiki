@@ -1,3 +1,15 @@
+## March 06, 2020 (Jonathan Nacionales)
+
+### Installed NASA/nos3
+
+I discovered that Vagrant 2.2.7 may have had a bug that caused vagrant plugins not to install.
+
+This prevented me from running the nos3 virtual machine.
+
+When I used Vagrant 2.2.5 and VirtualBox 6.0.18 it worked.
+* https://releases.hashicorp.com/vagrant/2.2.5/
+* https://www.virtualbox.org/wiki/Download_Old_Builds_6_0
+
 ## March 01, 2020 (Jonathan Nacionales)
 
 Found the following papers. Will read in detail later.

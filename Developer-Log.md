@@ -1,3 +1,7 @@
+## April 08, 2020 (Jonathan Nacionales)
+This is interesting
+https://futurism.com/nasa-telescope-vegetation-exoplanets
+
 ## March 06, 2020 (Jonathan Nacionales)
 
 ### Installed NASA/nos3
